@@ -1,5 +1,5 @@
 Welcome to the chatbot-ng-internal wiki!
-Welcome to the chatbot-ng-internal wiki!
+ 
 Here are some testing Instruction
 
 ### List of some main intents
@@ -35,7 +35,7 @@ Add sparql executer: <br>
 [Activate_component_intent] <br>
 succesfully Added SparqlExecuter you can add more components by saying Add and then name of the component. <br>
 
-Remove sparql executer: <br> (currently having some isse -  fixing)
+Remove sparql executer: (currently having some issue -  fixing) <br> 
 [Deactivate_component_intent] <br>
 succesfully removed SparqlExecuter from components list <br>
   
