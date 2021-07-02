@@ -35,7 +35,7 @@ Add sparql executer: <br>
 [Activate_component_intent] <br>
 succesfully Added SparqlExecuter you can add more components by saying Add and then name of the component. <br>
 
-Remove sparql executer: <br>
+Remove sparql executer: <br> (currently having some isse -  fixing)
 [Deactivate_component_intent] <br>
 succesfully removed SparqlExecuter from components list <br>
   
