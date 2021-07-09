@@ -5,37 +5,37 @@ Here are some testing Instruction
 
 ### Conversational Flow - 
 
-Add component 
-User - 
-Bot -
-User - 
+Add component <br>
+User - <br>
+Bot -  <br>
+User - <br>
 
-Remove component 
-User - 
-Bot -
-User - 
+Remove component <br>
+User - <br>
+Bot - <br>
+User - <br>
 
-Check your local component list
-User - 
-Bot -
-User - 
-
-
-Get live Qanary components
-User - 
-Bot -
-User - 
+Check your local component list <br>
+User - <br>
+Bot - <br>
+User -  <br>
 
 
-Ask questions
-User - 
-Bot -
-User - 
+Get live Qanary components <br>
+User - <br>
+Bot - <br>
+User - <br>
 
-Reset local component list 
-User - 
-Bot -
-User - 
+
+Ask questions <br>
+User - <br>
+Bot - <br>
+User - <br>
+
+Reset local component list  <br>
+User - <br>
+Bot - <br>
+User -  <br>
 
 
 
