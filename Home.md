@@ -59,5 +59,47 @@ Components list are now empty <br>
 
 
 
+Conversational Flow - 
+
+Add component 
+User - 
+Bot -
+User - 
+
+Remove component 
+User - 
+Bot -
+User - 
+
+Check your local component list
+User - 
+Bot -
+User - 
+
+
+Get live Qanary components
+User - 
+Bot -
+User - 
+
+
+Ask questions
+User - 
+Bot -
+User - 
+
+Reset local component list 
+User - 
+Bot -
+User - 
+
+
+
+
+
+
+
+
+
 
 
