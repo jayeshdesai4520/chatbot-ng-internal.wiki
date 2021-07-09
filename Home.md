@@ -2,6 +2,43 @@ Welcome to the chatbot-ng-internal wiki!
  
 Here are some testing Instruction
 
+
+### Conversational Flow - 
+
+Add component 
+User - 
+Bot -
+User - 
+
+Remove component 
+User - 
+Bot -
+User - 
+
+Check your local component list
+User - 
+Bot -
+User - 
+
+
+Get live Qanary components
+User - 
+Bot -
+User - 
+
+
+Ask questions
+User - 
+Bot -
+User - 
+
+Reset local component list 
+User - 
+Bot -
+User - 
+
+
+
 ### List of some main intents
 
 Template - <br>
@@ -56,50 +93,6 @@ resource:http://dbpedia.org/resource/Hulk answer:Robert Bruce Banner label:Hulk 
 reset component list: <br>
 [reset_list_of_components] <br>
 Components list are now empty <br>
-
-
-
-Conversational Flow - 
-
-Add component 
-User - 
-Bot -
-User - 
-
-Remove component 
-User - 
-Bot -
-User - 
-
-Check your local component list
-User - 
-Bot -
-User - 
-
-
-Get live Qanary components
-User - 
-Bot -
-User - 
-
-
-Ask questions
-User - 
-Bot -
-User - 
-
-Reset local component list 
-User - 
-Bot -
-User - 
-
-
-
-
-
-
-
-
 
 
 
