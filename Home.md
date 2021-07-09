@@ -6,36 +6,29 @@ Here are some testing Instruction
 ### Conversational Flow - 
 
 Add component <br>
-User - <br>
-Bot -  <br>
-User - <br>
+User - add ner dbpedia spotlight <br>
+Bot -  successfully Added NER-DBpediaSpotlight you can add more components by saying Add and then name of the component<br> 
 
 Remove component <br>
-User - <br>
-Bot - <br>
-User - <br>
+User - remove ner dbpedia spotlight <br>
+Bot - successfully removed "NER-DBpediaSpotlight" from components list <br> 
 
 Check your local component list <br>
-User - <br>
-Bot - <br>
-User -  <br>
-
+User - tell me a list of active components <br>
+Bot - currently, active components are NED-DBpediaSpotlight,QueryBuilderSimpleRealNam.....<br> 
 
 Get live Qanary components <br>
-User - <br>
-Bot - <br>
-User - <br>
+User - list of active qanary components <br>
+Bot - Total Active components are 55 and components are "coronabot-named-entity-recognition-location-de","SparqlExecuter","TagmeNED","MeaningCloud","NED-DBpediaSpotlight","coronabot-question-classification","QAnswerQueryBuilderAndExecutor","NERD-LuceneLinker","coronabot-missing-information","Dandelion","NER-FOX","WikidataQueryExecute.................<br> 
 
 
 Ask questions <br>
-User - <br>
-Bot - <br>
-User - <br>
+User - What is the real name of Superman? <br>
+Bot - resource:http://dbpedia.org/resource/Superman answer:Kal-El (birth name) label:Superman <br> 
 
 Reset local component list  <br>
-User - <br>
-Bot - <br>
-User -  <br>
+User - reset all of the components <br>
+Bot -  Components list are now empty <br> 
 
 
 
