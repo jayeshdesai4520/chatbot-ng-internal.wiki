@@ -81,6 +81,24 @@ What is the real name of hulk?: <br>
 [fallback] <br>
 resource:http://dbpedia.org/resource/Hulk answer:Robert Bruce Banner label:Hulk <br>
 
+#### Profile related Intents <br>
+
+create sport profile: <br>
+[Create profile intent] <br>
+cricket Profile added successfully. Now to use this profile you can say start cricket to activate the profile. <br>
+
+activate query builder to sport : <br>
+[Add components to profile] <br>
+Successfully Added QueryBuilder to cricket you can add more components by saying Add and then name of the component. <br>
+
+deactivate query builder from sport : <br>
+[Remove component from profile] <br>
+Successfully removed QueryBuilder from the components list of cricket. <br>
+
+start cricket : <br>
+[Activate profile component] <br>
+cricket Activated Successfully to know about active components use command 'list of active components'. <br>
+
 #### Additional intent added <br>
 
 reset component list: <br>
