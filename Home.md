@@ -95,9 +95,9 @@ deactivate query builder from sport : <br>
 [Remove component from profile] <br>
 Successfully removed QueryBuilder from the components list of cricket. <br>
 
-start cricket : <br>
+start sport : <br>
 [Activate profile component] <br>
-cricket Activated Successfully to know about active components use command 'list of active components'. <br>
+sport Activated Successfully to know about active components use command 'list of active components'. <br>
 
 to add default components use the command:  <br>
 start default component <br>
