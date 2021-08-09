@@ -99,6 +99,10 @@ start cricket : <br>
 [Activate profile component] <br>
 cricket Activated Successfully to know about active components use command 'list of active components'. <br>
 
+to add default components use the command:
+start default component <br>
+default component Activated Successfully to know about active components use command 'list of active components'. <br>
+
 #### Additional intent added <br>
 
 reset component list: <br>
