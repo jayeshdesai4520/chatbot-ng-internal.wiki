@@ -109,7 +109,13 @@ sport Activated Successfully to know about active components use command 'list o
 
 to add default components use the command:  <br>
 start default component <br>
-default component Activated Successfully to know about active components use command 'list of active components'. <br>
+default component Activated Successfully to know about active components use command 'list of active components'. <be>
+
+to see a list of components of a specific profile:  <br>
+show components of sport <br>
+Component information from profile <br>
+sport contains QueryBuilder <br>
+
 
 
 
