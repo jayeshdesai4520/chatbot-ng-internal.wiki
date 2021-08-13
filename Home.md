@@ -68,6 +68,14 @@ succesfully Added SparqlExecuter you can add more components by saying Add and t
 Remove sparql executer: (currently having some issue -  fixing) <br> 
 [Deactivate_component_intent] <br>
 succesfully removed SparqlExecuter from components list <br>
+
+reset component list: <br>
+[reset_list_of_components] <br>
+Components list are now empty <br>
+
+show components containing r: <br>
+[Component_startwith_Intent] <br>
+Components starting with r are ReMatch,RelNliodRel,RelationLinker2...... <br>
   
 ##### Get information about the current Qanary pipeline configuration: <br>
 
@@ -103,18 +111,7 @@ to add default components use the command:  <br>
 start default component <br>
 default component Activated Successfully to know about active components use command 'list of active components'. <br>
 
-#### Additional intent added <br>
 
-reset component list: <br>
-[reset_list_of_components] <br>
-Components list are now empty <br>
 
-show components containing r: <br>
-[Component_startwith_Intent] <br>
-Components starting with r are ReMatch,RelNliodRel,RelationLinker2...... <br>
-
-activate profile coronabot: <br>
-[Activate_profile_Intent] <br>
-coronabot Profile added successfully <br>
 
 
