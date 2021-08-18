@@ -1,4 +1,7 @@
-Welcome to the chatbot-ng-internal wiki!
+Modular DBpedia Chatbot <br>
+Student: Jayesh Desai <br>
+Mentors: Andreas Both, Alexander Perevalov, Ram G Athreya, Ricardo Usbeck <br>
+Proposal: [Google Summer of Code program](https://summerofcode.withgoogle.com/projects/#5922382260207616) <br>
  
 Here are some testing Instruction
 
