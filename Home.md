@@ -3,42 +3,32 @@
 **Mentors**: Andreas Both, Alexander Perevalov, Ram G Athreya, Ricardo Usbeck <br>
 **Proposal**: [Google Summer of Code program](https://summerofcode.withgoogle.com/projects/#5922382260207616) <br>
 [Final Application](https://tacoaccounttest.github.io/) <br> 
-**Please note all code/commits created in this repository were part of GSoC 2021. Please find the full commit list** [here](https://github.com/dbpedia/chatbot-ng/commits/main)
+**Please note all code/commits created in this repository were part of GSoC 2021. Please find the full commit list** [here](https://github.com/dbpedia/chatbot-ng/commits/main) <br>
+Please find [more information in the DBpedia forum](https://forum.dbpedia.org/t/modular-dbpedia-chatbot-gsoc-2021/953) and in the [blog of the project](https://jayeshdesai4520.github.io/DBpedia-GSoC-2021/about)
 
 
-Here are some testing Instruction
-
-
-### Conversational Flow - 
-
-Add component <br>
-User - add ner dbpedia spotlight <br>
-Bot -  successfully Added NER-DBpediaSpotlight you can add more components by saying Add and then name of the component<br> 
-
-Remove component <br>
-User - remove ner dbpedia spotlight <br>
-Bot - successfully removed "NER-DBpediaSpotlight" from components list <br> 
-
-Check your local component list <br>
-User - tell me a list of active components <br>
-Bot - currently, active components are NED-DBpediaSpotlight,QueryBuilderSimpleRealNam.....<br> 
-
-Get live Qanary components <br>
-User - list of active qanary components <br>
-Bot - Total Active components are 55 and components are "coronabot-named-entity-recognition-location-de","SparqlExecuter","TagmeNED","MeaningCloud","NED-DBpediaSpotlight","coronabot-question-classification","QAnswerQueryBuilderAndExecutor","NERD-LuceneLinker","coronabot-missing-information","Dandelion","NER-FOX","WikidataQueryExecute.................<br> 
-
-
-Ask questions <br>
-User - What is the real name of Superman? <br>
-Bot - resource:http://dbpedia.org/resource/Superman answer:Kal-El (birth name) label:Superman <br> 
-
-Reset local component list  <br>
-User - reset all of the components <br>
-Bot -  Components list are now empty <br> 
+# Project Description
+DBpedia Chatbot is made in Dialogflow it offers features of the Qanary framework and additional features like create profiles, Rdf visualization, and others command like add components, etc.
 
 
 
-### List of some main intents
+
+### Simple Conversational Flow - 
+
+User - Hi <br>
+Bot -  Greetings! I am the DBpedia bot, How can I assist? <br>
+User - Show local list of components <br>
+Bot - Currently, active components are NED-DBpediaSpotlight,QueryBuilderSimpleRealNameOfSuperHero,SparqlExecuter,OpenTapiocaNED,BirthDataQueryBuilder,WikidataQueryExecuter
+User - What is the real name of Batman?  <br>
+Bot- resource:http://dbpedia.org/resource/Batman answer: Bruce Wayne label: Batman  <br>
+
+# How it works:
+
+<img src="https://imgur.com/CQALTWn.png"> 
+
+# Screenshots
+
+# List of some main intents
 
 Template - <br>
 Example command <br>
@@ -121,6 +111,17 @@ to see a list of components of a specific profile:  <br>
 show components of sport <br>
 Component information from profile <br>
 sport contains QueryBuilder <br>
+
+# Tools and Technologies
+- DialogFlow
+- Node js
+- Python
+- SPARQL
+
+
+# Quick Links
+- [Qanary Framework](https://github.com/WDAqua/Qanary)
+- [Question Answer Components](https://github.com/WDAqua/Qanary-question-answering-components)
 
 
 
