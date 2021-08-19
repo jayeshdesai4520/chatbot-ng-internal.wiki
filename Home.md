@@ -1,10 +1,15 @@
-**Modular DBpedia Chatbot** <br>
+# **Modular DBpedia Chatbot** <br>
 **Student**: Jayesh Desai <br>
 **Mentors**: Andreas Both, Alexander Perevalov, Ram G Athreya, Ricardo Usbeck <br>
-**Proposal**: [Google Summer of Code program](https://summerofcode.withgoogle.com/projects/#5922382260207616) <br>
+**Proposal**: [Google Summer of Code program](https://summerofcode.withgoogle.com/projects/#5922382260207616) <br> <br>
 [Final Application](https://tacoaccounttest.github.io/) <br> 
 **Please note all code/commits created in this repository were part of GSoC 2021. Please find the full commit list** [here](https://github.com/dbpedia/chatbot-ng/commits/main) <br>
-Please find [more information in the DBpedia forum](https://forum.dbpedia.org/t/modular-dbpedia-chatbot-gsoc-2021/953) and in the [blog of the project](https://jayeshdesai4520.github.io/DBpedia-GSoC-2021/about)
+Please find [more information in the DBpedia forum](https://forum.dbpedia.org/t/modular-dbpedia-chatbot-gsoc-2021/953) and in the [blog of the project](https://jayeshdesai4520.github.io/DBpedia-GSoC-2021/about) <br>
+If you want to setup this project you can follow the Instruction given in [README.md](https://github.com/jayeshdesai4520/chatbot-ng-internal/blob/main/README.md) file
+
+# Quick Links
+- [Qanary Framework](https://github.com/WDAqua/Qanary)
+- [Question Answer Components](https://github.com/WDAqua/Qanary-question-answering-components)
 
 
 # Project Description
@@ -13,7 +18,7 @@ DBpedia Chatbot is made in Dialogflow it offers features of the Qanary framework
 
 
 
-### Simple Conversational Flow - 
+# Simple Conversational Flow - 
 
 User - Hi <br>
 Bot -  Greetings! I am the DBpedia bot, How can I assist? <br>
@@ -26,7 +31,15 @@ Bot- resource:http://dbpedia.org/resource/Batman answer: Bruce Wayne label: Batm
 
 <img src="https://imgur.com/CQALTWn.png"> 
 
+# Graph Visualization
+<img src="https://imgur.com/6J0nPv3.png"> 
+
 # Screenshots
+<img src="https://imgur.com/QJpa8Yz.png"> 
+
+<img src="https://imgur.com/8pbJb6T.png"> 
+<img src="https://imgur.com/qgl819f.png"> 
+<img src="https://imgur.com/wxUP4JU.png"> 
 
 # List of some main intents
 
@@ -119,9 +132,6 @@ sport contains QueryBuilder <br>
 - SPARQL
 
 
-# Quick Links
-- [Qanary Framework](https://github.com/WDAqua/Qanary)
-- [Question Answer Components](https://github.com/WDAqua/Qanary-question-answering-components)
 
 
 
