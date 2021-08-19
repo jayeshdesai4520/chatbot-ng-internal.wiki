@@ -1,8 +1,11 @@
-Modular DBpedia Chatbot <br>
-Student: Jayesh Desai <br>
-Mentors: Andreas Both, Alexander Perevalov, Ram G Athreya, Ricardo Usbeck <br>
-Proposal: [Google Summer of Code program](https://summerofcode.withgoogle.com/projects/#5922382260207616) <br>
- 
+**Modular DBpedia Chatbot** <br>
+**Student**: Jayesh Desai <br>
+**Mentors**: Andreas Both, Alexander Perevalov, Ram G Athreya, Ricardo Usbeck <br>
+**Proposal**: [Google Summer of Code program](https://summerofcode.withgoogle.com/projects/#5922382260207616) <br>
+[Final Application](https://tacoaccounttest.github.io/) <br> 
+**Please note all code/commits created in this repository were part of GSoC 2021. Please find the full commit list** [here](https://github.com/dbpedia/chatbot-ng/commits/main)
+
+
 Here are some testing Instruction
 
 
@@ -68,7 +71,7 @@ Add sparql executer: <br>
 [Activate_component_intent] <br>
 succesfully Added SparqlExecuter you can add more components by saying Add and then name of the component. <br>
 
-Remove sparql executer: (currently having some issue -  fixing) <br> 
+Remove sparql executer: <br> 
 [Deactivate_component_intent] <br>
 succesfully removed SparqlExecuter from components list <br>
 
