@@ -4,7 +4,7 @@
 **Proposal**: [Google Summer of Code program](https://summerofcode.withgoogle.com/projects/#5922382260207616) <br> <br>
 [Final Application](https://tacoaccounttest.github.io/) <br> 
 **Please note all code/commits created in this repository were part of GSoC 2021. Please find the full commit list** [here](https://github.com/dbpedia/chatbot-ng/commits/main) <br>
-Please find [more information in the DBpedia forum](https://forum.dbpedia.org/t/modular-dbpedia-chatbot-gsoc-2021/953) and in the [blog of the project](https://jayeshdesai4520.github.io/DBpedia-GSoC-2021/about) <br>
+Please find [more information in the DBpedia forum](https://forum.dbpedia.org/t/modular-dbpedia-chatbot-gsoc-2021/953) and in the [blog of the project for more detailed information.](https://jayeshdesai4520.github.io/DBpedia-GSoC-2021/about) <br>
 If you want to setup this project you can follow the Instruction given in [README.md](https://github.com/jayeshdesai4520/chatbot-ng-internal/blob/main/README.md) file
 
 # Quick Links
@@ -33,6 +33,11 @@ User - What is the real name of Batman?
 Bot- resource:http://dbpedia.org/resource/Batman answer: Bruce Wayne label: Batman  
 ```
 # How it works
+Let us take the question “What is the real name of Superman?” as running example. <br /> To ask this question to chatbot first you need to turn on following components  <br /> NED-DBpediaSpotlight,QueryBuilderSimpleRealNameOfSuperHero,SparqlExecuter
+<br />
+So basically, components play an important role here before asking any question you need to turn on component according to the question (To make it run remember the component list must be in order) 
+<br />
+If you want to learn more about Qanary Question Answering components There are around 30+ [Components](https://github.com/WDAqua/Qanary-question-answering-components) Integrated into Qanary. or you can simply ask "list of active Qanary components" to get the list of the available component to use.<br />
 
 <img src="https://imgur.com/CQALTWn.png"> 
 
